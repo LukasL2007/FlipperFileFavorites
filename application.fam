@@ -1,0 +1,11 @@
+App(
+    appid="flipper_file_favorites",
+    name="Flipper File Favorites",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="flipper_file_favorites_app",
+    requires=["gui"],
+    stack_size=8 * 1024,
+    fap_category="Tools",
+    fap_icon="app_icon.png",
+    fap_version="0.2.0",
+)
